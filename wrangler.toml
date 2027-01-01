@@ -1,4 +1,4 @@
-name = "ustavideo-ai-pro"
+name = "ustavideo-ai-pro-v1"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
@@ -7,7 +7,7 @@ directory = "./public"
 
 [[kv_namespaces]]
 binding = "JOBS"
-id = "PASTE_KV_NAMESPACE_ID"
+id = "0bad4ac2d30743648cfb0d6f47c6c4b1"
 
 [vars]
 RATE_LIMIT_PER_HOUR = "10"
