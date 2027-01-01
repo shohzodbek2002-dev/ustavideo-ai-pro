@@ -28,3 +28,4 @@ POST /api/video/generate, GET /api/video/status/:id, GET /api/video/history, GET
 
 ## Docs used
 https://docs.x.ai/developers/rest-api-reference/inference/videos.md
+ 
